@@ -2,18 +2,8 @@
 
 <div align="center">
 
-<style>
-      .video-bg{  position: fixed; /* Stays in place */
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 100%;
-        object-fit: cover; /* Fill screen without distortion */
-        z-index: 1;
-               }
-</style>
 
-<video  style='position: fixed; /* Stays in place */
+<video  style= '
         top: 0;
         left: 0;
         width: 100%;
