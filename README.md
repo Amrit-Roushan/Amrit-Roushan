@@ -1,23 +1,46 @@
-<!-- Creative terminal / neon profile for Amrit-Roushan -->
+<!-- CYBER TERMINAL PROFILE // Amrit-Roushan -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,45:101B3D,100:00E5FF&height=210&section=header&text=AMRIT%20ROUSHAN&fontSize=42&fontColor=EAFBFF&fontAlignY=36&desc=Building%20ideas%20into%20working%20software&descAlignY=58&descSize=16&animation=fadeIn" alt="Amrit Roushan profile banner"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020704,45:06210F,100:00FF66&height=210&section=header&text=AMRIT%20ROUSHAN&fontSize=42&fontColor=E7FFE9&fontAlignY=36&desc=SYSTEM%20ONLINE%20%2F%2F%20BUILDING%20THE%20FUTURE&descAlignY=58&descSize=16&animation=fadeIn" alt="Amrit Roushan profile banner"/>
 
 <a href="https://github.com/Amrit-Roushan">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=850&color=00E5FF&center=true&vCenter=true&width=700&lines=Computer+Science+Student;Python+%7C+C%2B%2B+%7C+CUDA+Developer;Exploring+AI%2FML+%26+Computer+Vision;Interested+in+3D+Graphics+%26+Developer+Tools" alt="Typing introduction"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=850&color=39FF14&center=true&vCenter=true&width=700&lines=Computer+Science+Student;Python+%7C+C%2B%2B+%7C+CUDA+Developer;Exploring+AI%2FML+%26+Computer+Vision;Interested+in+3D+Graphics+%26+Developer+Tools" alt="Typing introduction"/>
 </a>
 
 <br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-Amrit--Roushan-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Amrit-Roushan)
-[![Profile Views](https://komarev.com/ghpvc/?username=Amrit-Roushan&style=for-the-badge&color=00bcd4&label=PROFILE+VIEWS)](https://github.com/Amrit-Roushan)
+[![Profile Views](https://komarev.com/ghpvc/?username=Amrit-Roushan&style=for-the-badge&color=16A34A&label=PROFILE+VIEWS)](https://github.com/Amrit-Roushan)
 
 </div>
 
 ---
 
-## whoami
+## `root@amrit:~$ whoami`
+
+<div align="center">
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│  IDENTITY: AMRIT ROUSHAN                                     │
+│  ROLE:     COMPUTER SCIENCE STUDENT / DEVELOPER              │
+│  STATUS:   ONLINE                                             │
+│  FOCUS:    AI/ML • COMPUTER VISION • CUDA • 3D GRAPHICS       │
+│  MODE:     BUILD / DEBUG / LEARN / REPEAT                     │
+└──────────────────────────────────────────────────────────────┘
+```
+
+</div>
+
+```bash
+$ ./load_profile.sh --user amrit
+[ OK ] Identity loaded
+[ OK ] Development environment initialized
+[ RUN ] Turning ideas into working software...
+```
+
+
 
 - 🎓 Computer Science student exploring software engineering and applied AI.
 - 🔭 Building an **AI-powered 2D-to-3D reconstruction and interactive scene editing system**.
@@ -27,7 +50,7 @@
 
 ---
 
-## ⚙️ Tech stack & tools
+## `root@amrit:~$ ls ./toolkit`
 
 <div align="center">
 
@@ -59,7 +82,7 @@
 
 ---
 
-## 🚀 Featured work
+## `root@amrit:~$ ls ./projects --featured`
 
 <table>
 <tr>
@@ -94,7 +117,7 @@ A web-based rental platform for vehicle listings, bookings, customers, billing, 
 
 **In development**
 
-A computer-vision project exploring image-based 3D reconstruction, object segmentation and interactive scene editing.
+A computer-vision system exploring image-based 3D reconstruction, object segmentation and interactive scene editing.
 
 **Exploring:** Python · PyTorch · SAM3 · Computer Vision · 3D Graphics
 
@@ -103,7 +126,7 @@ A computer-vision project exploring image-based 3D reconstruction, object segmen
 
 ### 🌌 GPU Particle Simulation Engine
 
-A graphics and GPU-computing project focused on real-time particle simulation and visual effects.
+A GPU graphics project exploring real-time particle simulation, parallel computing and visual effects.
 
 **Built with:** C++20 · CUDA · OpenGL · GLFW · GLM · Dear ImGui
 
@@ -113,7 +136,7 @@ A graphics and GPU-computing project focused on real-time particle simulation an
 
 ---
 
-## 📊 GitHub dashboard
+## `root@amrit:~$ git status --short`
 
 <div align="center">
 
@@ -126,7 +149,7 @@ GitHub's native contribution calendar and activity overview are available direct
 
 ---
 
-## 🤝 Connect
+## `root@amrit:~$ ./connect.sh`
 
 <div align="center">
 
@@ -140,8 +163,10 @@ GitHub's native contribution calendar and activity overview are available direct
 
 <div align="center">
 
-### while (learning) { keep_building(); }
+### `while (learning) { keep_building(); }`
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,55:101B3D,100:050816&height=105&section=footer" alt="Footer"/>
+`[ SYSTEM MESSAGE ]` Curiosity is the exploit. Consistency is the privilege.
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF66,55:06210F,100:020704&height=105&section=footer" alt="Footer"/>
 
 </div>
