@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/Amrit-Roushan/Amrit-Roushan/main/assets/cyber-banner.svg?v=4" alt="Amrit Roushan red cyberpunk profile banner"/>
+<img width="100%" src="https://raw.githubusercontent.com/Amrit-Roushan/Amrit-Roushan/main/assets/cyber-banner.svg?v=5" alt="Amrit Roushan red cyberpunk profile banner"/>
 
 <a href="https://github.com/Amrit-Roushan">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=850&color=FF2635&center=true&vCenter=true&width=700&lines=Computer+Science+Student;Python+%7C+C%2B%2B+%7C+CUDA+Developer;Exploring+AI%2FML+%26+Computer+Vision;Interested+in+3D+Graphics+%26+Developer+Tools" alt="Typing introduction"/>
