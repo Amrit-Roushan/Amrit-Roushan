@@ -1,10 +1,10 @@
 <!-- CYBER TERMINAL PROFILE // Amrit-Roushan -->
 
-<div align="center" >
+<div align="center">
 
   <img
     width="100%"
-    src="https://raw.githubusercontent.com/Amrit-Roushan/Amrit-Roushan/main/assets/cyber-background.gif"
+    src="https://raw.githubusercontent.com/Amrit-Roushan/Amrit-Roushan/main/assets/cyber-background-small.gif?v=1"
     alt="Animated red cyberpunk background"
   />
 
@@ -48,8 +48,6 @@ $ ./load_profile.sh --user amrit
 [ OK ] Development environment initialized
 [ RUN ] Turning ideas into working software...
 ```
-
-
 
 - 🎓 Computer Science student exploring software engineering and applied AI.
 - 🔭 Building an **AI-powered 2D-to-3D reconstruction and interactive scene editing system**.
