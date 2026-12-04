@@ -1,45 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
 <defs>
-  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#050607"/><stop offset=".55" stop-color="#190405"/><stop offset="1" stop-color="#050607"/></linearGradient>
-  <linearGradient id="red" x2="1"><stop stop-color="#5b0008"/><stop offset=".5" stop-color="#ff1828"/><stop offset="1" stop-color="#65000a"/></linearGradient>
-  <linearGradient id="metal" x2="0" y2="1"><stop stop-color="#77706b"/><stop offset=".45" stop-color="#211c1c"/><stop offset="1" stop-color="#080809"/></linearGradient>
-  <radialGradient id="glow"><stop stop-color="#ff2535" stop-opacity=".55"/><stop offset="1" stop-color="#ff2535" stop-opacity="0"/></radialGradient>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#050607"/><stop offset=".52" stop-color="#190407"/><stop offset="1" stop-color="#050607"/></linearGradient>
+  <radialGradient id="redGlow"><stop stop-color="#ff1b2d" stop-opacity=".32"/><stop offset="1" stop-color="#ff1b2d" stop-opacity="0"/></radialGradient>
   <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#ff2635" stroke-opacity=".12" stroke-width="1"/></pattern>
-  <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
-  <filter id="shadow"><feGaussianBlur stdDeviation="4"/></filter>
+  <filter id="blur"><feGaussianBlur stdDeviation="22"/></filter>
+  <linearGradient id="panel" x2="1"><stop stop-color="#0a090b" stop-opacity=".97"/><stop offset=".55" stop-color="#16090c" stop-opacity=".97"/><stop offset="1" stop-color="#08090b" stop-opacity=".97"/></linearGradient>
 </defs>
 <rect width="1200" height="400" fill="url(#bg)"/>
 <rect width="1200" height="400" fill="url(#grid)"/>
-<circle cx="960" cy="70" r="250" fill="url(#glow)" filter="url(#blur)"/>
-<circle cx="1010" cy="35" r="180" fill="#18080b" stroke="#a10b19" stroke-width="3"/>
-<path d="M850 0Q920 45 900 100T970 200M1030 0Q990 70 1060 125T1100 240M1130 0Q1080 60 1150 110" fill="none" stroke="#ed1829" stroke-opacity=".45" stroke-width="5"/>
-<!-- armored cyber sentinel silhouette -->
-<path d="M0 400V230Q22 180 72 157L115 145Q120 65 225 25Q315 10 355 82L390 160Q420 188 432 250L470 400Z" fill="#08090b" stroke="#5e1118" stroke-width="5"/>
-<path d="M70 400Q78 280 130 226L190 190L310 194L385 250L425 400Z" fill="url(#metal)" stroke="#76131c" stroke-width="5"/>
-<path d="M135 210L145 110Q177 42 260 38Q333 49 352 121L366 211L324 248L173 248Z" fill="#0b0c0e" stroke="#8e2028" stroke-width="8"/>
-<path d="M153 130Q183 72 257 68Q322 75 345 133L335 190L301 218L190 218L157 185Z" fill="url(#metal)" stroke="#4d2023" stroke-width="5"/>
-<path d="M177 136L225 118L320 126L329 169L292 193L190 183Z" fill="#050809" stroke="#a21b25" stroke-width="5"/>
-<path d="M244 131L321 138L315 171L253 165Z" fill="#48a66a" stroke="#a4e6a8" stroke-width="3"/>
-<path d="M166 145L217 131L214 169L174 177Z" fill="#16090b" stroke="#bb1725" stroke-width="4"/>
-<circle cx="188" cy="155" r="19" fill="#ff1528" filter="url(#shadow)"/><circle cx="188" cy="155" r="9" fill="#fff0ed"/>
-<path d="M0 158L180 155" stroke="#ff1829" stroke-width="4"/><path d="M0 158L180 155" stroke="#ff1829" stroke-width="18" opacity=".25" filter="url(#blur)"/>
-<path d="M92 400L135 262L186 233L235 274L286 230L365 267L402 400" fill="none" stroke="#a5232b" stroke-width="9"/>
-<path d="M155 266L220 305L292 262L352 303" fill="none" stroke="#4c161b" stroke-width="17"/>
-<path d="M180 335L310 335M165 365L340 365" stroke="#d02a35" stroke-opacity=".45" stroke-width="4"/>
-<!-- distant industrial skyline -->
-<path d="M425 400L465 320L505 320L520 278L548 278L565 400M850 400L890 315L930 315L950 265L980 265L1000 400M1040 400L1060 295L1105 295L1120 250L1160 250L1185 400" fill="#09090b" stroke="#631018" stroke-width="3"/>
-<path d="M505 320V255M980 265V210M1120 250V185" stroke="#ff1828" stroke-width="4"/>
-<!-- HUD frame -->
-<path d="M430 65H1145L1170 90V300H455L430 275Z" fill="#070809" fill-opacity=".86" stroke="#d21a29" stroke-width="3"/>
-<path d="M430 65H760M900 65H1145M455 300H710M930 300H1170" stroke="#ff2836" stroke-width="5"/>
-<text x="480" y="112" fill="#f2eeee" font-family="monospace" font-size="23">root@amrit:~$ ./profile --init</text>
-<circle cx="875" cy="103" r="5" fill="#ff1b2c"/>
-<text x="475" y="195" fill="#f4eeee" font-family="Arial, sans-serif" font-weight="900" font-size="65" letter-spacing="2">AMRIT</text>
-<text x="690" y="195" fill="#ff2434" font-family="Arial, sans-serif" font-weight="900" font-size="65" letter-spacing="2">ROUSHAN</text>
-<path d="M478 215H1125" stroke="#ff1e2f" stroke-width="3"/>
-<text x="480" y="258" fill="#f5eeee" font-family="monospace" font-size="22" letter-spacing="3">SYSTEM ONLINE // BUILDING THE FUTURE</text>
-<path d="M478 278H1125" stroke="#7d131c" stroke-width="2"/>
-<text x="480" y="335" fill="#ff5964" font-family="monospace" font-size="17">AI/ML  •  COMPUTER VISION  •  CUDA  •  3D GRAPHICS</text>
-<text x="25" y="32" fill="#ff2434" font-family="monospace" font-size="12" opacity=".75">0101 // CYBER SYSTEMS // 0101 // ACCESS GRANTED</text>
-<text x="890" y="380" fill="#a7a0a0" font-family="monospace" font-size="11">AMRIT-ROUSHAN :: DEV PROFILE</text>
+<circle cx="1030" cy="50" r="300" fill="url(#redGlow)" filter="url(#blur)"/>
+<circle cx="170" cy="350" r="240" fill="url(#redGlow)" filter="url(#blur)"/>
+<path d="M0 75H1200M0 325H1200" stroke="#7e101b" stroke-opacity=".55" stroke-width="2"/>
+<path d="M70 0V400M1130 0V400" stroke="#9b1421" stroke-opacity=".25" stroke-width="2" stroke-dasharray="7 12"/>
+<path d="M0 118L130 118L165 83L260 83M1200 275L1080 275L1040 310L940 310" fill="none" stroke="#ff2434" stroke-opacity=".55" stroke-width="3"/>
+<path d="M82 155H1118L1150 187V265L1118 297H82L50 265V187Z" fill="url(#panel)" stroke="#d21a29" stroke-width="3"/>
+<path d="M82 155H385M815 155H1118M82 297H360M840 297H1118" stroke="#ff2836" stroke-width="5"/>
+<path d="M50 187H165M1035 265H1150" stroke="#ff2836" stroke-width="4"/>
+<text x="120" y="112" fill="#ff5360" font-family="monospace" font-size="14" letter-spacing="3">0101 // CYBER SYSTEMS // ACCESS GRANTED</text>
+<text x="120" y="202" fill="#f4eeee" font-family="monospace" font-size="22">root@amrit:~$ ./profile --init</text>
+<circle cx="1080" cy="193" r="6" fill="#ff1b2c"/>
+<text x="118" y="258" fill="#f4eeee" font-family="Arial, sans-serif" font-weight="900" font-size="67" letter-spacing="2">AMRIT</text>
+<text x="330" y="258" fill="#ff2434" font-family="Arial, sans-serif" font-weight="900" font-size="67" letter-spacing="2">ROUSHAN</text>
+<path d="M120 273H1080" stroke="#ff1e2f" stroke-width="2"/>
+<text x="120" y="342" fill="#ff5964" font-family="monospace" font-size="19" letter-spacing="2">SYSTEM ONLINE  //  AI/ML  •  COMPUTER VISION  •  CUDA  •  3D GRAPHICS</text>
+<text x="895" y="380" fill="#a7a0a0" font-family="monospace" font-size="11">AMRIT-ROUSHAN :: DEV PROFILE</text>
+<g fill="#ff2635"><circle cx="35" cy="35" r="3"/><circle cx="1165" cy="35" r="3"/><circle cx="35" cy="365" r="3"/><circle cx="1165" cy="365" r="3"/></g>
 </svg>
