@@ -1,16 +1,151 @@
-## Hi there 👋
+<!-- Creative terminal / neon profile for Amrit-Roushan -->
 
-<!--
-**Amrit-Roushan/Amrit-Roushan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,45:101B3D,100:00E5FF&height=210&section=header&text=AMRIT%20ROUSHAN&fontSize=42&fontColor=EAFBFF&fontAlignY=36&desc=Building%20ideas%20into%20working%20software&descAlignY=58&descSize=16&animation=fadeIn" alt="Amrit Roushan profile banner"/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://github.com/Amrit-Roushan">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=850&color=00E5FF&center=true&vCenter=true&width=700&lines=Computer+Science+Student;Python+%7C+C%2B%2B+%7C+CUDA+Developer;Exploring+AI%2FML+%26+Computer+Vision;Interested+in+3D+Graphics+%26+Developer+Tools" alt="Typing introduction"/>
+</a>
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-Amrit--Roushan-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Amrit-Roushan)
+[![Profile Views](https://komarev.com/ghpvc/?username=Amrit-Roushan&style=for-the-badge&color=00bcd4&label=PROFILE+VIEWS)](https://github.com/Amrit-Roushan)
+
+</div>
+
+---
+
+## whoami
+
+- 🎓 Computer Science student exploring software engineering and applied AI.
+- 🔭 Building an **AI-powered 2D-to-3D reconstruction and interactive scene editing system**.
+- 🧠 Exploring **AI/ML, computer vision, CUDA and 3D graphics**.
+- 🛠️ I enjoy building practical applications, experimenting with systems, and automating developer workflows.
+- ⚡ Motto: **Learn deeply. Build boldly. Keep iterating.**
+
+---
+
+## ⚙️ Tech stack & tools
+
+<div align="center">
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**AI / Graphics / Backend**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
+![OpenGL](https://img.shields.io/badge/OpenGL-5586A4?style=for-the-badge&logo=opengl&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)
+
+</div>
+
+---
+
+## 🚀 Featured work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧩 Smart F5 — VS Code Extension
+
+A zero-configuration run workflow for C, C++, Java and Python. Detects toolchains and runs the active source file from VS Code.
+
+**Built with:** JavaScript · VS Code API · Node.js
+
+[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-00B8D9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Amrit-Roushan/Smart-F5)
+
+</td>
+<td width="50%" valign="top">
+
+### 🚗 Car Rental Management System
+
+A web-based rental platform for vehicle listings, bookings, customers, billing, employee operations and reporting.
+
+**Built with:** Python · Flask · MySQL · HTML · CSS · JavaScript
+
+[![Repository](https://img.shields.io/badge/VIEW_SHOWCASE-00B8D9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Amrit-Roushan/CarRentalManagement-Showcase)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-111827?style=for-the-badge&logo=render&logoColor=white)](https://carrentalmanagementwebpage.onrender.com/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧠 AI-Powered 2D-to-3D Reconstruction
+
+**In development**
+
+A computer-vision project exploring image-based 3D reconstruction, object segmentation and interactive scene editing.
+
+**Exploring:** Python · PyTorch · SAM3 · Computer Vision · 3D Graphics
+
+</td>
+<td width="50%" valign="top">
+
+### 🌌 GPU Particle Simulation Engine
+
+A graphics and GPU-computing project focused on real-time particle simulation and visual effects.
+
+**Built with:** C++20 · CUDA · OpenGL · GLFW · GLM · Dear ImGui
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📊 GitHub dashboard
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Amrit-Roushan&show_icons=true&hide_border=true&bg_color=050816&title_color=00E5FF&text_color=CFD8E3&icon_color=00E5FF&rank_icon=github" alt="GitHub statistics"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amrit-Roushan&layout=compact&hide_border=true&bg_color=050816&title_color=00E5FF&text_color=CFD8E3" alt="Most used languages"/>
+</div>
+
+<div align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Amrit-Roushan&bg_color=050816&color=CFD8E3&line=00E5FF&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity graph"/>
+</div>
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Amrit-Roushan&theme=onestar&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub profile trophies"/>
+</div>
+
+---
+
+## 🤝 Connect
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/Amrit-Roushan)
+
+*Interested in collaborating on software, AI/ML, computer vision and graphics projects? Explore my repositories and connect.*
+
+</div>
+
+---
+
+<div align="center">
+
+### while (learning) { keep_building(); }
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,55:101B3D,100:050816&height=105&section=footer" alt="Footer"/>
+
+</div>
