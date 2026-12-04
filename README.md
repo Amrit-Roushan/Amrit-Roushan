@@ -5,7 +5,7 @@
 
   <img
     width="95%"
-    src="https://raw.githubusercontent.com/Amrit-Roushan/Amrit-Roushan/main/assets/cyber-banner.svg?v=6"
+    src="https://raw.githubusercontent.com/Amrit-Roushan/Amrit-Roushan/main/assets/Animated%20Red%20HUD%20Software%20Portfolio.gif"
     alt="Amrit Roushan cyberpunk profile banner"
   />
 
