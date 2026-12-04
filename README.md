@@ -84,6 +84,24 @@ $ ./load_profile.sh --user amrit
 
 ---
 
+## `root@amrit:~$ ./snake.exe`
+
+<div align="center">
+
+<a href="https://amrit-roushan.github.io/Amrit-Roushan/snake/">
+  <img width="92%" src="https://raw.githubusercontent.com/Amrit-Roushan/Amrit-Roushan/main/assets/snake-preview.svg" alt="Python Snake arcade game — click to play"/>
+</a>
+
+[![▶ PLAY SNAKE](https://img.shields.io/badge/▶_PLAY_SNAKE-FF2635?style=for-the-badge&logo=python&logoColor=white)](https://amrit-roushan.github.io/Amrit-Roushan/snake/)
+
+**A tiny arcade break inside my developer profile.** Click the preview or button to play in your browser.
+
+<sub>Arrow keys / WASD • Mobile touch controls • Personal best score</sub>
+
+</div>
+
+---
+
 ## `root@amrit:~$ ls ./projects --featured`
 
 <table>
