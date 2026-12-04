@@ -2,16 +2,16 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020704,45:06210F,100:00FF66&height=210&section=header&text=AMRIT%20ROUSHAN&fontSize=42&fontColor=E7FFE9&fontAlignY=36&desc=SYSTEM%20ONLINE%20%2F%2F%20BUILDING%20THE%20FUTURE&descAlignY=58&descSize=16&animation=fadeIn" alt="Amrit Roushan profile banner"/>
+<img width="100%" src="https://raw.githubusercontent.com/Amrit-Roushan/Amrit-Roushan/main/assets/cyber-banner.svg" alt="Amrit Roushan red cyberpunk profile banner"/>
 
 <a href="https://github.com/Amrit-Roushan">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=850&color=39FF14&center=true&vCenter=true&width=700&lines=Computer+Science+Student;Python+%7C+C%2B%2B+%7C+CUDA+Developer;Exploring+AI%2FML+%26+Computer+Vision;Interested+in+3D+Graphics+%26+Developer+Tools" alt="Typing introduction"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=850&color=FF2635&center=true&vCenter=true&width=700&lines=Computer+Science+Student;Python+%7C+C%2B%2B+%7C+CUDA+Developer;Exploring+AI%2FML+%26+Computer+Vision;Interested+in+3D+Graphics+%26+Developer+Tools" alt="Typing introduction"/>
 </a>
 
 <br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-Amrit--Roushan-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Amrit-Roushan)
-[![Profile Views](https://komarev.com/ghpvc/?username=Amrit-Roushan&style=for-the-badge&color=16A34A&label=PROFILE+VIEWS)](https://github.com/Amrit-Roushan)
+[![Profile Views](https://komarev.com/ghpvc/?username=Amrit-Roushan&style=for-the-badge&color=DC2626&label=PROFILE+VIEWS)](https://github.com/Amrit-Roushan)
 
 </div>
 
@@ -167,6 +167,6 @@ GitHub's native contribution calendar and activity overview are available direct
 
 `[ SYSTEM MESSAGE ]` Curiosity is the exploit. Consistency is the privilege.
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF66,55:06210F,100:020704&height=105&section=footer" alt="Footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2635,55:26060A,100:050607&height=105&section=footer" alt="Red cyberpunk footer"/>
 
 </div>
