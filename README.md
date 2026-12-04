@@ -58,7 +58,7 @@ $ ./load_profile.sh --user amrit
 
 **Languages**
 
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://amrit-roushan.github.io/Amrit-Roushan/snake/)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -84,23 +84,6 @@ $ ./load_profile.sh --user amrit
 
 ---
 
-## `root@amrit:~$ ./snake.exe`
-
-<div align="center">
-
-<a href="https://amrit-roushan.github.io/Amrit-Roushan/snake/">
-  <img width="92%" src="https://raw.githubusercontent.com/Amrit-Roushan/Amrit-Roushan/main/assets/snake-preview.svg" alt="Python Snake arcade game — click to play"/>
-</a>
-
-[![▶ PLAY SNAKE](https://img.shields.io/badge/▶_PLAY_SNAKE-FF2635?style=for-the-badge&logo=python&logoColor=white)](https://amrit-roushan.github.io/Amrit-Roushan/snake/)
-
-**A tiny arcade break inside my developer profile.** Click the preview or button to play in your browser.
-
-<sub>Arrow keys / WASD • Mobile touch controls • Personal best score</sub>
-
-</div>
-
----
 
 ## `root@amrit:~$ ls ./projects --featured`
 
