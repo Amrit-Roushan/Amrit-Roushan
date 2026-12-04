@@ -19,7 +19,7 @@
 <text x="135" y="285" fill="#ff5360" font-family="monospace" font-size="28" letter-spacing="4">root@amrit:~$ ./profile --init</text>
 <circle cx="860" cy="270" r="9" fill="#ff1b2c"/>
 <text x="130" y="430" fill="#f4eeee" font-family="Arial, sans-serif" font-weight="900" font-size="118" letter-spacing="2">AMRIT</text>
-<text x="565" y="430" fill="#ff2434" font-family="Arial, sans-serif" font-weight="900" font-size="118" letter-spacing="2">ROUSHAN</text>
+<text x="650" y="430" fill="#ff2434" font-family="Arial, sans-serif" font-weight="900" font-size="118" letter-spacing="2">ROUSHAN</text>
 <path d="M135 465H1375" stroke="#ff1e2f" stroke-width="4"/>
 <text x="135" y="535" fill="#f4eeee" font-family="monospace" font-size="34" letter-spacing="5">SYSTEM ONLINE  //  BUILDING THE FUTURE</text>
 <text x="135" y="635" fill="#ff5964" font-family="monospace" font-size="27" letter-spacing="2">AI/ML  •  COMPUTER VISION  •  CUDA  •  3D GRAPHICS</text>
