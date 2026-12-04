@@ -116,17 +116,13 @@ A graphics and GPU-computing project focused on real-time particle simulation an
 ## 📊 GitHub dashboard
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Amrit-Roushan&show_icons=true&hide_border=true&bg_color=050816&title_color=00E5FF&text_color=CFD8E3&icon_color=00E5FF&rank_icon=github" alt="GitHub statistics"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amrit-Roushan&layout=compact&hide_border=true&bg_color=050816&title_color=00E5FF&text_color=CFD8E3" alt="Most used languages"/>
+
+[![Repositories](https://img.shields.io/badge/Explore-My%20Repositories-00B8D9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Amrit-Roushan?tab=repositories)
+[![Contributions](https://img.shields.io/badge/View-Contribution%20Activity-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Amrit-Roushan)
+
 </div>
 
-<div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Amrit-Roushan&bg_color=050816&color=CFD8E3&line=00E5FF&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity graph"/>
-</div>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Amrit-Roushan&theme=onestar&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub profile trophies"/>
-</div>
+GitHub's native contribution calendar and activity overview are available directly on [my profile](https://github.com/Amrit-Roushan). This keeps the profile dashboard readable without depending on third-party image services.
 
 ---
 
