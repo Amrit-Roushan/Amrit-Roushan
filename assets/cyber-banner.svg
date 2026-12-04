@@ -1,28 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="748" viewBox="0 0 1600 748">
 <defs>
-  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#050607"/><stop offset=".52" stop-color="#190407"/><stop offset="1" stop-color="#050607"/></linearGradient>
-  <radialGradient id="redGlow"><stop stop-color="#ff1b2d" stop-opacity=".32"/><stop offset="1" stop-color="#ff1b2d" stop-opacity="0"/></radialGradient>
-  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#ff2635" stroke-opacity=".12" stroke-width="1"/></pattern>
-  <filter id="blur"><feGaussianBlur stdDeviation="22"/></filter>
-  <linearGradient id="panel" x2="1"><stop stop-color="#0a090b" stop-opacity=".97"/><stop offset=".55" stop-color="#16090c" stop-opacity=".97"/><stop offset="1" stop-color="#08090b" stop-opacity=".97"/></linearGradient>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050506"/><stop offset=".52" stop-color="#160508"/><stop offset="1" stop-color="#050506"/></linearGradient>
+  <radialGradient id="redGlow"><stop stop-color="#ff172b" stop-opacity=".28"/><stop offset="1" stop-color="#ff172b" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#ff2635" stroke-opacity=".12" stroke-width="1.4"/></pattern>
+  <filter id="blur"><feGaussianBlur stdDeviation="38"/></filter>
+  <linearGradient id="panel" x2="1"><stop stop-color="#080809" stop-opacity=".98"/><stop offset=".55" stop-color="#17090c" stop-opacity=".98"/><stop offset="1" stop-color="#080809" stop-opacity=".98"/></linearGradient>
 </defs>
-<rect width="1200" height="400" fill="url(#bg)"/>
-<rect width="1200" height="400" fill="url(#grid)"/>
-<circle cx="1030" cy="50" r="300" fill="url(#redGlow)" filter="url(#blur)"/>
-<circle cx="170" cy="350" r="240" fill="url(#redGlow)" filter="url(#blur)"/>
-<path d="M0 75H1200M0 325H1200" stroke="#7e101b" stroke-opacity=".55" stroke-width="2"/>
-<path d="M70 0V400M1130 0V400" stroke="#9b1421" stroke-opacity=".25" stroke-width="2" stroke-dasharray="7 12"/>
-<path d="M0 118L130 118L165 83L260 83M1200 275L1080 275L1040 310L940 310" fill="none" stroke="#ff2434" stroke-opacity=".55" stroke-width="3"/>
-<path d="M82 155H1118L1150 187V265L1118 297H82L50 265V187Z" fill="url(#panel)" stroke="#d21a29" stroke-width="3"/>
-<path d="M82 155H385M815 155H1118M82 297H360M840 297H1118" stroke="#ff2836" stroke-width="5"/>
-<path d="M50 187H165M1035 265H1150" stroke="#ff2836" stroke-width="4"/>
-<text x="120" y="112" fill="#ff5360" font-family="monospace" font-size="14" letter-spacing="3">0101 // CYBER SYSTEMS // ACCESS GRANTED</text>
-<text x="120" y="202" fill="#f4eeee" font-family="monospace" font-size="22">root@amrit:~$ ./profile --init</text>
-<circle cx="1080" cy="193" r="6" fill="#ff1b2c"/>
-<text x="118" y="258" fill="#f4eeee" font-family="Arial, sans-serif" font-weight="900" font-size="67" letter-spacing="2">AMRIT</text>
-<text x="330" y="258" fill="#ff2434" font-family="Arial, sans-serif" font-weight="900" font-size="67" letter-spacing="2">ROUSHAN</text>
-<path d="M120 273H1080" stroke="#ff1e2f" stroke-width="2"/>
-<text x="120" y="342" fill="#ff5964" font-family="monospace" font-size="19" letter-spacing="2">SYSTEM ONLINE  //  AI/ML  •  COMPUTER VISION  •  CUDA  •  3D GRAPHICS</text>
-<text x="895" y="380" fill="#a7a0a0" font-family="monospace" font-size="11">AMRIT-ROUSHAN :: DEV PROFILE</text>
-<g fill="#ff2635"><circle cx="35" cy="35" r="3"/><circle cx="1165" cy="35" r="3"/><circle cx="35" cy="365" r="3"/><circle cx="1165" cy="365" r="3"/></g>
+<rect width="1600" height="748" fill="url(#bg)"/>
+<rect width="1600" height="748" fill="url(#grid)"/>
+<circle cx="1380" cy="90" r="420" fill="url(#redGlow)" filter="url(#blur)"/>
+<circle cx="170" cy="670" r="350" fill="url(#redGlow)" filter="url(#blur)"/>
+<path d="M0 135H1600M0 615H1600" stroke="#7e101b" stroke-opacity=".5" stroke-width="2"/>
+<path d="M105 0V748M1495 0V748" stroke="#9b1421" stroke-opacity=".22" stroke-width="2" stroke-dasharray="9 16"/>
+<path d="M0 210L210 210L270 150L420 150M1600 535L1390 535L1330 595L1180 595" fill="none" stroke="#ff2434" stroke-opacity=".6" stroke-width="4"/>
+<path d="M105 185H1450L1515 250V500L1450 565H105L40 500V250Z" fill="url(#panel)" stroke="#d21a29" stroke-width="4"/>
+<path d="M105 185H650M960 185H1450M105 565H560M1020 565H1450" stroke="#ff2836" stroke-width="8"/>
+<path d="M40 250H230M1330 500H1515" stroke="#ff2836" stroke-width="6"/>
+<text x="135" y="285" fill="#ff5360" font-family="monospace" font-size="28" letter-spacing="4">root@amrit:~$ ./profile --init</text>
+<circle cx="860" cy="270" r="9" fill="#ff1b2c"/>
+<text x="130" y="430" fill="#f4eeee" font-family="Arial, sans-serif" font-weight="900" font-size="118" letter-spacing="2">AMRIT</text>
+<text x="465" y="430" fill="#ff2434" font-family="Arial, sans-serif" font-weight="900" font-size="118" letter-spacing="2">ROUSHAN</text>
+<path d="M135 465H1375" stroke="#ff1e2f" stroke-width="4"/>
+<text x="135" y="535" fill="#f4eeee" font-family="monospace" font-size="34" letter-spacing="5">SYSTEM ONLINE  //  BUILDING THE FUTURE</text>
+<text x="135" y="635" fill="#ff5964" font-family="monospace" font-size="27" letter-spacing="2">AI/ML  •  COMPUTER VISION  •  CUDA  •  3D GRAPHICS</text>
+<text x="1190" y="690" fill="#a7a0a0" font-family="monospace" font-size="16" letter-spacing="1">AMRIT-ROUSHAN :: DEV PROFILE</text>
+<g fill="#ff2635"><circle cx="55" cy="55" r="5"/><circle cx="1545" cy="55" r="5"/><circle cx="55" cy="693" r="5"/><circle cx="1545" cy="693" r="5"/></g>
 </svg>
