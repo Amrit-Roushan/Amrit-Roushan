@@ -3,6 +3,8 @@
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050506"/><stop offset=".52" stop-color="#160508"/><stop offset="1" stop-color="#050506"/></linearGradient>
   <radialGradient id="redGlow"><stop stop-color="#ff172b" stop-opacity=".28"/><stop offset="1" stop-color="#ff172b" stop-opacity="0"/></radialGradient>
   <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#ff2635" stroke-opacity=".12" stroke-width="1.4"/></pattern>
+  <pattern id="scan" width="4" height="8" patternUnits="userSpaceOnUse"><path d="M0 7.5H4" stroke="#ff5360" stroke-opacity=".055" stroke-width="1"/></pattern>
+  <linearGradient id="sideGlow" x1="0" x2="1"><stop stop-color="#ff1428" stop-opacity="0"/><stop offset=".5" stop-color="#ff1428" stop-opacity=".24"/><stop offset="1" stop-color="#ff1428" stop-opacity="0"/></linearGradient>
   <filter id="blur"><feGaussianBlur stdDeviation="38"/></filter>
   <linearGradient id="panel" x2="1"><stop stop-color="#080809" stop-opacity=".98"/><stop offset=".55" stop-color="#17090c" stop-opacity=".98"/><stop offset="1" stop-color="#080809" stop-opacity=".98"/></linearGradient>
 </defs>
@@ -10,6 +12,20 @@
 <rect width="1600" height="748" fill="url(#grid)"/>
 <circle cx="1380" cy="90" r="420" fill="url(#redGlow)" filter="url(#blur)"/>
 <circle cx="170" cy="670" r="350" fill="url(#redGlow)" filter="url(#blur)"/>
+<!-- atmospheric cyber background: faint red haze, scanlines, circuitry and data nodes -->
+<rect x="0" y="0" width="1600" height="748" fill="url(#scan)"/>
+<path d="M0 85H250L292 127H390M1600 115H1380L1335 160H1260M0 560H180L225 515H315M1600 625H1425L1380 580H1295" fill="none" stroke="#ff2635" stroke-opacity=".34" stroke-width="3"/>
+<path d="M75 0V95L120 140V205M1525 0V105L1480 150V215M60 748V660L115 605V560M1540 748V650L1490 600V555" fill="none" stroke="#ff2635" stroke-opacity=".28" stroke-width="3"/>
+<path d="M260 0L330 70V115M1340 0L1270 70V115M255 748L325 678V640M1345 748L1275 678V640" fill="none" stroke="#ff2635" stroke-opacity=".22" stroke-width="2"/>
+<g fill="#ff2635" fill-opacity=".48">
+ <circle cx="250" cy="127" r="5"/><circle cx="390" cy="127" r="4"/><circle cx="1380" cy="160" r="5"/><circle cx="1260" cy="160" r="4"/>
+ <circle cx="180" cy="560" r="5"/><circle cx="315" cy="515" r="4"/><circle cx="1425" cy="625" r="5"/><circle cx="1295" cy="580" r="4"/>
+</g>
+<g fill="#ff2635" fill-opacity=".10" font-family="monospace" font-size="20">
+ <text x="70" y="330">01001001</text><text x="70" y="358">10110100</text><text x="1370" y="340">11001010</text><text x="1370" y="368">00101101</text>
+ <text x="270" y="710">SYS://AMRIT/BUILD</text><text x="1280" y="80">SECURE.SESSION</text>
+</g>
+<path d="M0 370H1600" stroke="url(#sideGlow)" stroke-width="2"/>
 <path d="M0 135H1600M0 615H1600" stroke="#7e101b" stroke-opacity=".5" stroke-width="2"/>
 <path d="M105 0V748M1495 0V748" stroke="#9b1421" stroke-opacity=".22" stroke-width="2" stroke-dasharray="9 16"/>
 <path d="M0 210L210 210L270 150L420 150M1600 535L1390 535L1330 595L1180 595" fill="none" stroke="#ff2434" stroke-opacity=".6" stroke-width="4"/>
