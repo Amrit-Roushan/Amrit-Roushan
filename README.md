@@ -2,11 +2,6 @@
 
 <div align="center">
 
-  <img
-    width="100%"
-    src="https://raw.githubusercontent.com/Amrit-Roushan/Amrit-Roushan/main/assets/cyber-background-small.gif?v=1"
-    alt="Animated red cyberpunk background"
-  />
 
   <img
     width="95%"
