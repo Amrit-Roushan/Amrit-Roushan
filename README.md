@@ -10,7 +10,7 @@
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Amrit--Roushan-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Amrit-Roushan)
+[![GitHub](https://img.shields.io/badge/GitHub-Amrit--Roushan-26060A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Amrit-Roushan)
 
 </div>
 
@@ -93,7 +93,7 @@ A zero-configuration run workflow for C, C++, Java and Python. Detects toolchain
 
 **Built with:** JavaScript · VS Code API · Node.js
 
-[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-00B8D9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Amrit-Roushan/Smart-F5)
+[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-D7192D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Amrit-Roushan/Smart-F5)
 
 </td>
 <td width="50%" valign="top">
@@ -104,8 +104,8 @@ A web-based rental platform for vehicle listings, bookings, customers, billing, 
 
 **Built with:** Python · Flask · MySQL · HTML · CSS · JavaScript
 
-[![Repository](https://img.shields.io/badge/VIEW_SHOWCASE-00B8D9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Amrit-Roushan/CarRentalManagement-Showcase)
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-111827?style=for-the-badge&logo=render&logoColor=white)](https://carrentalmanagementwebpage.onrender.com/)
+[![Repository](https://img.shields.io/badge/VIEW_SHOWCASE-D7192D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Amrit-Roushan/CarRentalManagement-Showcase)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-26060A?style=for-the-badge&logo=render&logoColor=white)](https://carrentalmanagementwebpage.onrender.com/)
 
 </td>
 </tr>
@@ -139,8 +139,8 @@ A GPU graphics project exploring real-time particle simulation, parallel computi
 
 <div align="center">
 
-[![Repositories](https://img.shields.io/badge/Explore-My%20Repositories-00B8D9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Amrit-Roushan?tab=repositories)
-[![Contributions](https://img.shields.io/badge/View-Contribution%20Activity-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Amrit-Roushan)
+[![Repositories](https://img.shields.io/badge/Explore-My%20Repositories-D7192D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Amrit-Roushan?tab=repositories)
+[![Contributions](https://img.shields.io/badge/View-Contribution%20Activity-26060A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Amrit-Roushan)
 
 </div>
 
