@@ -2,6 +2,17 @@
 
 <div align="center">
 
+<video  style='position: fixed; /* Stays in place */
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover; /* Fill screen without distortion */
+        z-index: -1; /* Behind content */' class="video-bg" autoplay muted loop playsinline>
+    <source src="https://raw.githubusercontent.com/Amrit-Roushan/Amrit-Roushan/blob/main/assets/14471939_3840_2160_30fps%20(1).mp4" type="video/mp4">
+    Your browser does not support the video tag.
+</video>
+
 <img width="95%" style='margin:auto;scale:0.7;' src="https://raw.githubusercontent.com/Amrit-Roushan/Amrit-Roushan/main/assets/cyber-banner.svg?v=6" alt="Amrit Roushan red cyberpunk profile banner"/>
 
 <a href="https://github.com/Amrit-Roushan">
