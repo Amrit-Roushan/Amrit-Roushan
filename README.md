@@ -9,7 +9,7 @@
         height: 100%;
         object-fit: cover; /* Fill screen without distortion */
         z-index: -1; /* Behind content */' class="video-bg" autoplay muted loop playsinline>
-    <source src="https://raw.githubusercontent.com/Amrit-Roushan/Amrit-Roushan/blob/main/assets/14471939_3840_2160_30fps%20(1).mp4" type="video/mp4">
+    <source src="https://raw.githubusercontent.com/Amrit-Roushan/Amrit-Roushan/main/assets/14471939_3840_2160_30fps%20(1).mp4" type="video/mp4">
     Your browser does not support the video tag.
 </video>
 
