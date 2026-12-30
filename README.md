@@ -104,12 +104,15 @@ A zero-configuration run workflow for C, C++, Java and Python. Detects toolchain
 
 ### 🚗 Car Rental Management System
 
-A web-based rental platform for vehicle listings, bookings, customers, billing, employee operations and reporting.
+A two-part car-rental project with a Flask web application and a Windows desktop demonstration app. Covers vehicle listings, bookings, customers, rentals, billing, employee operations and reporting.
 
-**Built with:** Python · Flask · MySQL · HTML · CSS · JavaScript
+**Web stack:** Python · Flask · Supabase PostgreSQL · HTML · CSS · JavaScript  
+**Desktop stack:** Python · Tkinter · Flask REST API
 
-[![Repository](https://img.shields.io/badge/VIEW_SHOWCASE-D7192D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Amrit-Roushan/CarRentalManagement-Showcase)
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-26060A?style=for-the-badge&logo=render&logoColor=white)](https://carrentalmanagementwebpage.onrender.com/)
+[![Web Showcase](https://img.shields.io/badge/WEB_SHOWCASE-D7192D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Amrit-Roushan/CarRentalManagementWebpage-Showcase)
+[![Desktop Showcase](https://img.shields.io/badge/DESKTOP_SHOWCASE-26060A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Amrit-Roushan/CarRentalManagementApplication-Showcase)
+[![Desktop Employee Demo](https://img.shields.io/badge/DESKTOP_EMPLOYEE_DEMO-2563EB?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Amrit-Roushan/CarRentalManagementApplication-Showcase/releases/tag/desktop-v1.0.0)
+[![Live Web Demo](https://img.shields.io/badge/LIVE_WEB_DEMO-16a34a?style=for-the-badge&logo=render&logoColor=white)](https://carrentalmanagementwebpage.onrender.com/)
 
 </td>
 </tr>
